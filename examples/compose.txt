@@ -1,0 +1,11 @@
+// Build a pipeline from two functions. Both outlive their defining calls.
+fn shift(n: Int) -> (Int) -> Int =
+    fn add(x: Int) -> Int = x + n;
+    add;
+
+fn compose(f: (Int) -> Int, g: (Int) -> Int) -> (Int) -> Int =
+    fn apply(x: Int) -> Int = f(g(x));
+    apply;
+
+let transform = compose(shift(10), shift(2));
+transform(30)
