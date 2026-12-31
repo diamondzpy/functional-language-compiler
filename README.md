@@ -103,9 +103,3 @@ type   ::= "Int" | "Bool" | "(" (type ("," type)*)? ")" "->" type
   declarations, mutual recursion, mutable variables, or I/O primitives.
 - The CLI limits execution to 50 million instructions. Deeply nested syntax
   and large non-tail recursion can exhaust resources. Run trusted input only.
-
-## Background
-
-An independent implementation inspired by compiler coursework at Waterloo,
-built with AI assistance. The grammar, VM, examples and tests were written
-for this repository. It contains no course starter code or assignment solutions.
